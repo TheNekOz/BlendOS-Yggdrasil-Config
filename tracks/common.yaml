@@ -36,7 +36,6 @@ packages:
   - 'tar'
   - 'util-linux'
   - 'xz'
-  - 'bash'
   - 'bash-completion'
   - 'bind'
   - 'blend'
@@ -162,7 +161,6 @@ aur-packages:
   # --- cursors ---
   - 'posy-cursors'
   # apps
-  - 'filen-desktop-bin'
   - 'vscodium'
   - 'zed-bin'
   - 'zen-browser-bin'

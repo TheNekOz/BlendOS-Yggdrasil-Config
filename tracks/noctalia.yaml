@@ -2,6 +2,14 @@ repo: 'https://pkg-repo.blendos.co'
 impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Yggdrasil-Config/main/tracks'
 track: 'common'
 
+# akshara only inherits a list from the parent track if this track declares the
+# same key, so keep these present (even empty) or common.yaml's packages (incl.
+# sudo/base-devel), services, user-services and commands get dropped.
+packages: []
+services: []
+user-services: []
+commands: []
+
 aur-packages:
   # --- desktop / shell ---
   - 'noctalia-greeter-git' # greeter
