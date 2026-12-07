@@ -4,7 +4,7 @@ Daily use [blendOS](https://blendos.co) configuration for my computers.
 
 ## Repository layout
 ```
-BlendOS-Config/
+BlendOS-Yggdrasil-Config/
 ├── .gitattributes          # LF normalization for all text files
 ├── README.md
 ├── hosts/                  # One file per machine (deployed as /system.yaml)
