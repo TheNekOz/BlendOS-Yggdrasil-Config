@@ -14,5 +14,8 @@ packages:
   - 'nvidia-utils'
   - 'lib32-nvidia-utils'
 
+aur-packages:
+  - 'vmware-workstation'
+
 services:
   - 'nvidia-persistenced.service'

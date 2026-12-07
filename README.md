@@ -1,6 +1,6 @@
 # BlendOS Yggdrasil Config
 
-Daily use [blendOS](https://blendos.co) configuration for my computers.
+Börked [blendOS](https://blendos.co) configuration. Toy config not in use, I went back to Nix.
 
 ## Repository layout
 ```
