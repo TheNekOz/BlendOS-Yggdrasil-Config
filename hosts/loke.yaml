@@ -8,8 +8,8 @@ package-repos:
     repo-url: 'https://mirror.cachyos.org/repo/x86_64/cachyos'
 
 packages:
-  - 'linux-cachyos'
-  - 'linux-cachyos-headers'
+  - 'linux-cachyos-bore'
+  - 'linux-cachyos-bore-headers'
   - 'libvirt'
   - 'qemu-desktop'
   - 'virtiofsd'
