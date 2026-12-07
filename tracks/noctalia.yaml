@@ -1,5 +1,5 @@
 repo: 'https://pkg-repo.blendos.co'
-impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Config/main/tracks'
+impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Yggdrasil-Config/main/tracks'
 track: 'common'
 
 aur-packages:

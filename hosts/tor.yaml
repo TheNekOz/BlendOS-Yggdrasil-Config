@@ -1,6 +1,6 @@
 # Tor - Lenovo LOQ laptop (AMD Zen4, NVIDIA, battery)
 repo: 'https://pkg-repo.blendos.co'
-impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Config/main/tracks'
+impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Yggdrasil-Config/main/tracks'
 track: 'noctalia'
 
 package-repos:
