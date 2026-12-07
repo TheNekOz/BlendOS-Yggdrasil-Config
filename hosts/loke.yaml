@@ -1,0 +1,24 @@
+# Loke - test VM (libvirt)
+repo: 'https://pkg-repo.blendos.co'
+impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Config/main/tracks'
+track: 'noctalia'
+
+package-repos:
+  - name: 'cachyos'
+    repo-url: 'https://mirror.cachyos.org/repo/x86_64/cachyos'
+
+packages:
+  - 'linux-cachyos'
+  - 'linux-cachyos-headers'
+  - 'libvirt'
+  - 'qemu-desktop'
+  - 'virtiofsd'
+  - 'edk2-ovmf'
+  - 'dnsmasq'
+
+aur-packages:
+  - 'bridge-utils'
+
+services:
+  - 'libvirtd.service'
+  - 'virtnetworkd.service'

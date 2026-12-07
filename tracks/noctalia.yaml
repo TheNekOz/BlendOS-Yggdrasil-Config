@@ -1,0 +1,14 @@
+repo: 'https://pkg-repo.blendos.co'
+impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Config/main/tracks'
+track: 'common'
+
+aur-packages:
+  # --- desktop / shell ---
+  - 'noctalia-greeter-git' # greeter
+  - 'noctalia-git' # shell
+  - 'umbriel-git' # window manager
+  - 'xdg-desktop-portal-umbriel-git'
+  - 'udevil' # provides devmon
+  - 'xpadneo-dkms'
+  - 'xone-dkms'
+  - 'jstest-gtk-git'

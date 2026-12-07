@@ -1,0 +1,23 @@
+# Tor - Lenovo LOQ laptop (AMD Zen4, NVIDIA, battery)
+repo: 'https://pkg-repo.blendos.co'
+impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Config/main/tracks'
+track: 'noctalia'
+
+package-repos:
+  - name: 'cachyos-znver4'
+    repo-url: 'https://mirror.cachyos.org/repo/x86_64_v4/cachyos-znver4'
+
+packages:
+  - 'linux-cachyos'
+  - 'linux-cachyos-headers'
+  - 'linux-cachyos-nvidia-open'
+  - 'nvidia-utils'
+  - 'lib32-nvidia-utils'
+  - 'upower'
+
+aur-packages:
+  - 'vmware-workstation'
+
+services:
+  - 'nvidia-persistenced.service'
+  - 'upower.service'

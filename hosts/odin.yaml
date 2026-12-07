@@ -1,0 +1,18 @@
+# Odin - self-built desktop (AMD Zen3, NVIDIA)
+repo: 'https://pkg-repo.blendos.co'
+impl: 'https://raw.githubusercontent.com/TheNekOz/BlendOS-Config/main/tracks'
+track: 'noctalia'
+
+package-repos:
+  - name: 'cachyos-v3'
+    repo-url: 'https://mirror.cachyos.org/repo/x86_64_v3/cachyos-v3'
+
+packages:
+  - 'linux-cachyos'
+  - 'linux-cachyos-headers'
+  - 'linux-cachyos-nvidia-open'
+  - 'nvidia-utils'
+  - 'lib32-nvidia-utils'
+
+services:
+  - 'nvidia-persistenced.service'
