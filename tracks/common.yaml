@@ -161,25 +161,28 @@ aur-packages:
   # --- cursors ---
   - 'posy-cursors'
   # apps
-  - 'vscodium'
+  # Electron/Node apps are kept on -bin variants: source builds drag in
+  # nodejs-lts-* packages that conflict with npm's plain nodejs under paru
+  # --noconfirm, and they take far longer to build.
+  - 'vscodium-bin'
   - 'zed-bin'
   - 'zen-browser-bin'
-  - 'github-desktop'
+  - 'github-desktop-bin' # source pulls nodejs-lts-iron
   - 'unityhub'
-  - 'arduino-ide'
+  - 'arduino-ide-bin' # source pulls nodejs-lts-iron
   - 'protonplus'
   - 'filen-desktop-bin'
   - 'localsend-bin'
   - 'gale-bin'
   - 'rimsort-bin'
-  - 'heroic-games-launcher'
+  - 'heroic-games-launcher-bin'
   - 'itch-bin'
   - 'melonds'
-  - 'ruffle'
+  - 'ruffle-nightly-bin' # source pulls nodejs-lts-jod
   - 'azahar'
   - 'osu-lazer-bin'
-  - 'vesktop'
-  - 'teams-for-linux'
+  - 'vesktop-bin'
+  - 'teams-for-linux-bin'
   - 'onlyoffice-bin'
   - 'opentabletdriver'
   # gaming / emulation (AUR-only)
